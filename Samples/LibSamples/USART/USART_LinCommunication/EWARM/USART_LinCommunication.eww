@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspace>
+    <project>
+        <path>$WS_DIR$\..\..\..\SRAM\SRAM_ECC\EWARM\SRAM_ECC.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\USART_LinCommunication.ewp</path>
+    </project>
+    <batchBuild />
+</workspace>
